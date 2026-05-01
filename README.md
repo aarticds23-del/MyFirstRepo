@@ -1,1 +1,2 @@
-"This is my first project"
+"# My First Repo" 
+"This is my first GitHub project." 
